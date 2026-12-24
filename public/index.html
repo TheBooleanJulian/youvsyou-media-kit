@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You vs You media kit: logos and brand files</title>
+<meta name="description" content="Download the official You vs You Academy and Man Edge Ment logos in PNG and JPG, with usage notes and company text.">
+<link rel="icon" href="logos/youvsyou-academy-transparent.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="You vs You media kit">
+<meta property="og:description" content="Official You vs You logos and company text, ready to download.">
+<style>
+@font-face{font-family:"Chakra Petch";font-weight:600;font-display:swap;src:url(fonts/chakra-petch-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+/* Julian Unified UI tokens (tbj-brand/dist/tokens.css), only those used here */
+:root{
+  color-scheme:dark;
+  --font-display:"Chakra Petch","Rajdhani",system-ui,sans-serif;
+  --font-sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --bg:#05060d;--surface:#0b0e1a;--surface-raised:#121629;--line:#262d52;--line-strong:#6370b6;
+  --ink:#e8ecff;--ink-muted:#9ca5d4;--cyan:#00e5ff;--magenta:#ff2bd6;--cyan-ink:#19e6ff;--on-accent:#02101a;
+  --radius-md:6px;
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+  color-scheme:light;
+  --bg:#f3f5ff;--surface:#fff;--surface-raised:#eaeefc;--line:#cdd4f0;--line-strong:#6c76a8;
+  --ink:#0b1030;--ink-muted:#414a78;--cyan:#00c8e8;--magenta:#f01fc8;--cyan-ink:#00657d}}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#f3f5ff;--surface:#fff;--surface-raised:#eaeefc;--line:#cdd4f0;--line-strong:#6c76a8;
+  --ink:#0b1030;--ink-muted:#414a78;--cyan:#00c8e8;--magenta:#f01fc8;--cyan-ink:#00657d}
+
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font-sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.15;text-wrap:balance}
+a{color:var(--cyan-ink)}
+:focus-visible{outline:2px solid var(--cyan-ink);outline-offset:3px;border-radius:2px}
+button{font:inherit;color:inherit;cursor:pointer}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0}
+.top span{font-family:var(--font-display);font-weight:600}
+.top button{background:none;border:1px solid var(--line-strong);border-radius:var(--radius-md);padding:8px 14px;min-height:40px;font-size:14px}
+.top button:hover,.copy button:hover{background:var(--surface-raised)}
+
+.intro{display:grid;grid-template-columns:1fr auto;gap:24px 48px;align-items:end;padding:40px 0 32px}
+.intro h1{font-size:clamp(34px,5.4vw,60px)}
+.intro p{color:var(--ink-muted);max-width:52ch;margin-top:14px;font-size:18px}
+.btn{display:inline-block;background:var(--cyan);color:var(--on-accent);font-family:var(--font-display);font-weight:600;
+  font-size:17px;text-decoration:none;padding:14px 22px;border-radius:var(--radius-md);white-space:nowrap}
+.btn:hover{filter:brightness(1.08)}
+.all small{display:block;margin-top:8px;font:400 13px/1.4 var(--font-mono);color:var(--ink-muted)}
+
+.jump{display:flex;flex-wrap:wrap;gap:8px 24px;padding:28px 0 0;margin:0;list-style:none}
+.jump a{display:inline-block;padding:6px 0}
+
+section{padding-top:72px}
+.set-head{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;margin-bottom:20px}
+h2{font-size:28px}
+.set-head p{color:var(--ink-muted)}
+.tiles{list-style:none;padding:0;display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;display:flex;flex-direction:column}
+.view{display:grid;place-items:center;aspect-ratio:1;overflow:hidden}
+.view img{display:block;width:72%;height:72%;object-fit:contain}
+.on-white{background:#fff}
+[class*=clear-]{--a:#fff;--b:#e6e8f0;background:repeating-conic-gradient(var(--a) 0 25%,var(--b) 0 50%) 0 0/20px 20px}
+.clear-dark{--a:#1d2030;--b:#282c40}
+.meta{padding:14px 16px 16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;flex:1}
+.meta h3{font-size:16px}
+.dim{font:400 12px/1.5 var(--font-mono);color:var(--ink-muted)}
+.get{display:flex;flex-wrap:wrap;gap:6px;grid-column:2;grid-row:1/3}
+.get a{font:400 13px/1 var(--font-mono);text-decoration:none;padding:9px 10px;border:1px solid var(--line-strong);border-radius:4px}
+.get a:hover{background:var(--cyan);border-color:var(--cyan);color:var(--on-accent)}
+
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 56px;margin-top:20px}
+.cols h3{font-size:18px;margin-bottom:8px}
+.cols ul{padding-left:20px}.cols li{margin:6px 0}
+.cols dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
+.cols dt{font-family:var(--font-mono);font-size:14px;line-height:1.8}
+
+.copy{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:150px 1fr auto;gap:8px 24px;align-items:start}
+.copy:last-child{border-bottom:1px solid var(--line)}
+.copies{margin-top:20px}
+.copy h3{font-size:16px;line-height:1.6}
+.copy p{max-width:68ch}
+.copy button{background:none;border:1px solid var(--line-strong);border-radius:4px;padding:8px 14px;font-size:14px;min-width:84px}
+
+footer{margin-top:88px;border-top:1px solid var(--line);padding:28px 0 48px;color:var(--ink-muted);font-size:15px}
+
+@media (max-width:720px){
+  .intro{grid-template-columns:1fr;padding-top:20px}
+  .tiles,.cols{grid-template-columns:1fr}
+  .meta{grid-template-columns:1fr}.get{grid-column:1;grid-row:auto;margin-top:10px}
+  .get a{padding:12px}
+  .copy{grid-template-columns:1fr}.copy button{justify-self:start;min-height:40px}
+  section{padding-top:56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><span>You vs You</span><button type="button" id="theme">Light mode</button></header>
+
+<main>
+<div class="intro">
+  <div><h1>You vs You media kit</h1>
+  <p>Official logos and company text for partners, event organisers and press. Coach: Vvishwaas.</p></div>
+  <div class="all"><a class="btn" href="logos/youvsyou-academy-transparent.png" download>Academy logo</a><small>Also see Man Edge Ment below</small></div>
+</div>
+
+<nav aria-label="Sections"><ul class="jump">
+  <li><a href="#academy">You vs You Academy</a></li><li><a href="#manedgement">Man Edge Ment</a></li>
+  <li><a href="#using">Using the logos</a></li><li><a href="#text">Company text</a></li>
+</ul></nav>
+
+<section class="set" id="academy"><div class="set-head"><h2>You vs You Academy</h2><p>The main logo. Use it for websites, posters, social posts and slides.</p></div>
+<ul class="tiles">
+  <li class="tile"><div class="view on-white"><img src="logos/youvsyou-academy-on-white.jpg" alt="You vs You Academy logo on white" width="990" height="990" loading="lazy"></div><div class="meta"><h3>On white</h3><p class="dim">990 × 990 px</p><div class="get"><a href="logos/youvsyou-academy-on-white.jpg" download aria-label="Download You vs You Academy, on white, JPG">JPG</a></div></div></li>
+  <li class="tile"><div class="view clear-light"><img src="logos/youvsyou-academy-transparent.png" alt="You vs You Academy logo, transparent background" width="990" height="990" loading="lazy"></div><div class="meta"><h3>Transparent</h3><p class="dim">990 × 990 px</p><div class="get"><a href="logos/youvsyou-academy-transparent.png" download aria-label="Download You vs You Academy, transparent, PNG">PNG</a></div></div></li>
+</ul></section>
+
+<section class="set" id="manedgement"><div class="set-head"><h2>Man Edge Ment</h2><p>The same badge with the Man Edge Ment wordmark.</p></div>
+<ul class="tiles">
+  <li class="tile"><div class="view on-white"><img src="logos/youvsyou-manedgement-on-white.jpg" alt="Man Edge Ment logo on white" width="1514" height="1513" loading="lazy"></div><div class="meta"><h3>On white</h3><p class="dim">1514 × 1513 px</p><div class="get"><a href="logos/youvsyou-manedgement-on-white.jpg" download aria-label="Download Man Edge Ment, on white, JPG">JPG</a></div></div></li>
+  <li class="tile"><div class="view clear-light"><img src="logos/youvsyou-manedgement-transparent.png" alt="Man Edge Ment logo, transparent background" width="1514" height="1513" loading="lazy"></div><div class="meta"><h3>Transparent</h3><p class="dim">1514 × 1513 px</p><div class="get"><a href="logos/youvsyou-manedgement-transparent.png" download aria-label="Download Man Edge Ment, transparent, PNG">PNG</a></div></div></li>
+</ul></section>
+
+<section id="using"><h2>Using the logos</h2>
+<div class="cols">
+  <div><h3>Which file to pick</h3><dl>
+    <dt>PNG</dt><dd>Transparent background. Use on dark or coloured backgrounds, websites, slides and social posts.</dd>
+    <dt>JPG</dt><dd>White background. Use for print, documents and places that do not accept transparency.</dd></dl></div>
+  <div><h3>Please</h3><ul>
+    <li>Keep the logo full colour and leave it unaltered.</li>
+    <li>Leave clear space around it, at least a tenth of its width.</li>
+    <li>Don’t stretch, recolour, redraw or add effects to it.</li>
+    <li>Ask the coach first if you want to use it on merchandise or for paid advertising.</li></ul></div>
+</div></section>
+
+<section id="text"><h2>Company text</h2>
+<div class="copies">
+  <div class="copy"><h3>Name</h3><p>You vs You Academy</p><button type="button">Copy</button></div>
+  <div class="copy"><h3>Programme</h3><p>Man Edge Ment</p><button type="button">Copy</button></div>
+  <div class="copy"><h3>Coach</h3><p>Vvishwaas</p><button type="button">Copy</button></div>
+  <div class="copy"><h3>One line</h3><p>You vs You Academy is coaching built around the one opponent everyone has: yourself.</p><button type="button">Copy</button></div>
+</div></section>
+</main>
+
+<footer>Built by TheBooleanJulian</footer>
+</div>
+<script>
+(function () {
+  var root = document.documentElement, button = document.getElementById('theme'), saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  if (saved) root.dataset.theme = saved;
+  function current() { return root.dataset.theme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); }
+  function label() { button.textContent = current() === 'dark' ? 'Light mode' : 'Dark mode'; }
+  button.onclick = function () {
+    root.dataset.theme = current() === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    label();
+  };
+  label();
+  document.querySelectorAll('.copy button').forEach(function (b) {
+    var p = b.parentNode.querySelector('p');
+    b.setAttribute('aria-label', 'Copy ' + b.parentNode.querySelector('h3').textContent.toLowerCase());
+    b.onclick = function () {
+      function done(text) { b.textContent = text; setTimeout(function () { b.textContent = 'Copy'; }, 1600); }
+      function select() { getSelection().selectAllChildren(p); done('Selected'); }
+      if (!navigator.clipboard) return select();
+      navigator.clipboard.writeText(p.textContent).then(function () { done('Copied'); }, select);
+    };
+  });
+})();
+</script>
+</body>
+</html>
